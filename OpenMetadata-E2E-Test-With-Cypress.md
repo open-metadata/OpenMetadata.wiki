@@ -1,1 +1,0 @@
-This is the parent page for OpenMetadata E2E Test With Cypress.
