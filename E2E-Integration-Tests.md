@@ -26,28 +26,44 @@
   3.2 Go to Explore page and look at a new asset (table, pipeline, dashboard, topic, mlmodel)
   3.3 All of these should be available in "Recent Views" and should be clickable and go to the respective entity page
   3.4 Log out and Log-in, and we should still see the last "Recent Views."
-4.  My Data
-  4.1 Assign ownership of an entity to a logged-in user; it should appear on the landing page
-  4.2 Assign ownership to an entity to a team that the logged-in user belongs to; it should appear on the landing page
-  4.3 Assign ownership to the logged-in user for about 20 assets. We should only show 5 in and show "View All" the correct count
+
+### My Data
+
+  1. Assign ownership of an entity to a logged-in user; it should appear on the landing page
+
+  2. Assign ownership to an entity to a team that the logged-in user belongs to; it should appear on the landing page
+
+  3. Assign ownership to the logged-in user for about 20 assets. We should only show 5 in and show "View All" the correct count
         Example: 
 <img width="307" alt="image" src="https://user-images.githubusercontent.com/38649/192158182-badd930b-2d87-45c7-93c3-59d8a0a552ca.png">
        Here, we are showing three assets but View All shows count as 6
-  4.4 Remove ownership, and it should accurately represent the count in My Data
-  4.5 Clicking on any of these entities should take you to the entity page
-  4.6 Clicking on the View More should take you to the User Profile -> My Data page
-  4.7 Test if the assets indeed belong to the user and/or their teams
-  4.8 Test if the pagination works on the My Data page in User Profile
 
-5. Following
-   5.1 Follow an entity and make sure that entity appears on the Landing page under the Following section (right-side)        
+  4. Remove ownership, and it should accurately represent the count in My Data
+
+  5. Clicking on any of these entities should take you to the entity page
+
+  6. Clicking on the View More should take you to the User Profile -> My Data page
+
+  7. Test if the assets indeed belong to the user and/or their teams
+
+  8. Test if the pagination works on the My Data page in User Profile
+
+### Following
+
+  1. Follow an entity and make sure that entity appears on the Landing page under the Following section (right-side)        
 <img width="291" alt="image" src="https://user-images.githubusercontent.com/38649/192158581-62a04477-6c29-4ee1-b672-c7b98796f5fc.png">
-   5.2 Follow 20 entities, and we should only show 5 in the Follow Section and show "view all" with the correct count
+
+  2. Follow 20 entities, and we should only show 5 in the Follow Section and show "view all" with the correct count
 <img width="304" alt="image" src="https://user-images.githubusercontent.com/38649/192158614-0b85627c-6456-4e34-9857-d2d887e7032c.png">
-   5.3 Unfollow an entity, and it should accurately represent the count on the landing page "View All"
-   5.4 Clicking on any of these entities should take you to the entity page
-   5.5 Clicking on the View More should take you to the User Profile -> "Following" page
-   5.6 Test if the assets are indeed followed by the user and/or their teams
-   5.7 Test if the pagination works on the Follow page in User Profile
+
+  3. Unfollow an entity, and it should accurately represent the count on the landing page "View All"
+
+  4. Clicking on any of these entities should take you to the entity page
+
+  5. Clicking on the View More should take you to the User Profile -> "Following" page
+
+  6. Test if the assets are indeed followed by the user and/or their teams
+
+  7. Test if the pagination works on the Follow page in User Profile
 
 6. 
