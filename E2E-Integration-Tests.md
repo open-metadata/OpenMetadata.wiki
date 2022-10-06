@@ -64,9 +64,9 @@
 
   6. Test if the assets are indeed followed by the user and/or their teams
 
-  7. Test if the pagination works on the Follow page in User Profile
+  7. Test if the pagination works on the Follow page in the User Profile
 
-## E2E Test for Bots
+## Test for Bots
 - Check if the delete button on the ingestion bot is disabled
 - Create a bot with OpenMetadata JWT token and token expiration time of 1hr and verify the expiration time. 
 - Verify the created bot’s display name and description on the bot listing page
