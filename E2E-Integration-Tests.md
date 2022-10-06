@@ -67,16 +67,18 @@
   7. Test if the pagination works on the Follow page in the User Profile
 
 ## Test for Bots
-- Check if the delete button on the ingestion bot is disabled
-- Create a bot with OpenMetadata JWT token and token expiration time of 1hr and verify the expiration time. 
-- Verify the created bot’s display name and description on the bot listing page
-- Edit, revoke and update the token expiration time for created bot and verify the expiry date and time, selected from the token expiration dropdown.
- > - 1 Hour
+- The user Should not be able to delete the ingestion bot
+- The user Should be able to create a bot with OpenMetadata JWT `AuthMechanism` with token expiry.
+- Created bot should match the expiry time and `AuthMechanism`
+- Created bot should match the display name and description on the bot listing as well as on the bot details page
+- The user should be able to revoke the token if already present
+- The user should be able to Edit the Token expiry and verify the same
+- The user should be able to set all these expiration
+> - 1 Hour
 >  - 1 Day
 >  - 7 Days
 >  - 30 Days
 >  - 60 Days
 >  - 90 Days
 >  - Unlimited Days
-- Edit/Update the display name and description and verify the updated description on the bot listing and bot details page
-- Delete the created bot and verify the deleted bot on the bot listing page 
+- The user should be able to delete the created bot
