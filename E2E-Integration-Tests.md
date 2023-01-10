@@ -244,5 +244,9 @@
 - Delete created alert for Webhook/Slack/MSteams
 
 
+## Advanced Search
+- Advance search should work properly for all fields ( owner, tier, tags, service, and more )
+- Advance search should work properly for Add Group functionality
+- Advance search should work properly for Add Rule Functionality
 
 
