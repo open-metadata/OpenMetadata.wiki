@@ -66,7 +66,7 @@
 
   7. Test if the pagination works on the Follow page in the User Profile
 
-## Test for Bots
+## Test for Bots 
 - The user Should not be able to delete the ingestion bot
 - The user Should be able to create a bot with OpenMetadata JWT `AuthMechanism` with token expiry.
 - Created bot should match the expiry time and `AuthMechanism`
@@ -82,3 +82,101 @@
 >  - 90 Days
 >  - Unlimited Days
 - The user should be able to delete the created bot
+
+## Test for MyData
+- MyData Page should render properly with all the required components
+- Recent view section and redirection should work for the table entity
+- Recent view section and redirection should work for the topic entity
+- Recent view section and redirection should work for the dashboard entity
+- Recent view section and redirection should work for the pipeline entity
+- Listing Recent search terms with redirection should work properly
+- My data, following & feed section should work properly for the table entity
+- My data, following & feed section should work properly for the topic entity
+- My data, following & feed section should work properly for the dashboard entity
+- My data, following & feed section should work properly for the pipeline entity
+- My data and the following section, CTA should work properly (Skipped)
+
+## Test for basic auth 
+- Signup and Login with signed-up credentials
+- Sign in using invalid credentials
+- Forgot password and login with a new password
+
+## Test for Custom Properties
+- Add update and delete Integer custom properties
+- Edit created a property for all entities
+- Delete created property for all entities
+- Add update and delete String custom properties
+- Add update and delete Markdown custom properties
+
+## Data Quality
+- Ingest MySQL data
+- Ingest profiler data
+- Check if the profiler is ingested properly
+- Add table test case with new test suite
+- Edit Test Case 
+- Delete Test Case
+- Add Column test case
+- Edit column Test Case 
+- Delete column Test Case
+- Delete the Test suite
+- Delete MySQL service
+- Profiler matrix and test case graph should be visible
+- SQL query should be visible while editing the test case
+
+## Entity details page
+- Add Owner and Tier for entity
+- Remove Owner and Tier for entity
+- Add and check the active announcements for the entity
+- Delete entity flow should work properly
+- Edit lineage for all entities
+- Add announcement and verify the active announcement for the entity
+
+## Glossary
+- Create a new glossary
+- Verify added glossary details
+- Create glossary term
+- Updating data of glossary
+- Updating data of glossary term
+- Check the Assets Tab (add glossary term to the entity)
+- Remove the Glossary term from the entity
+- Delete glossary term
+- Delete glossary
+
+## Policies
+- Default Policies and Roles should be displayed
+- Add new policy
+- Edit policy description
+- Add a new rule
+- Edit rule name for created Rule
+- Delete new rule
+- Delete the last rule and validate
+- Delete created policy
+
+## Roles
+- Default Roles and Policies should be displayed
+- Add a new role and check all tab data
+- Add a new role without selecting data
+- Edit created role
+- Add a new policy to the created role
+- Remove added policy from the created role
+- Check if the last policy is not removed
+- Delete created Role
+- Create and Assign a role to a user
+
+## Service
+- Add the service
+- Update service description and owner
+
+
+## Tags
+- Required Details should be available
+- Add new tag category flow
+- Add new tag flow
+- Use a newly created tag for any entity
+- Check the Usage of the tag and it should redirect to explore page with the tags filter
+- Delete Tag flow
+
+
+
+
+
