@@ -21,8 +21,8 @@
 
 1. Landing page should load with Zero errors as a non-admin user
 2. It should have all the assets and their counts correctly on the left side top panel
-3. Recent views should be either be empty if this the new user who logs in, and it should be relevant recent views if the existing user logs in
-  3.1 Login as a new user, test if the recent views are empty
+3. Recent views should be either be empty if this the new user who logs in, and they should be relevant recent views if the existing user logs in
+  3.1 Login as a new user, and test if the recent views are empty
   3.2 Go to Explore page and look at a new asset (table, pipeline, dashboard, topic, mlmodel)
   3.3 All of these should be available in "Recent Views" and should be clickable and go to the respective entity page
   3.4 Log out and Log-in, and we should still see the last "Recent Views."
@@ -42,7 +42,7 @@
 
   5. Clicking on any of these entities should take you to the entity page
 
-  6. Clicking on the View More should take you to the User Profile -> My Data page
+  6. Clicking on View More should take you to the User Profile -> My Data page
 
   7. Test if the assets indeed belong to the user and/or their teams
 
@@ -60,7 +60,7 @@
 
   4. Clicking on any of these entities should take you to the entity page
 
-  5. Clicking on the View More should take you to the User Profile -> "Following" page
+  5. Clicking on View More should take you to the User Profile -> "Following" page
 
   6. Test if the assets are indeed followed by the user and/or their teams
 
@@ -176,6 +176,72 @@
 - Check the Usage of the tag and it should redirect to explore page with the tags filter
 - Delete Tag flow
 
+## Team
+- Add a new team
+- Add owner to created team
+- Add user to created team
+- Join team should work properly
+- Update the display name for the created team
+- Update description for created team
+- Leave team flow should work properly
+- Permanently deleting soft deleted team
+- Permanently deleting a team without soft deleting
+- Add a group team type and assign it as an owner of the entity
+- Check the total count of users and teams
+
+## Teams Hierarchy
+- Add nested teams and test TeamsSelectable
+- Check the hierarchy in Add User page
+
+## Users
+- Add new User
+- Soft delete user
+- Restore soft deleted user
+- Permanently Delete Soft Deleted User
+
+## Admin 
+- Add a new Admin
+- Soft delete Admin
+- Restore soft deleted admin
+- Permanently Delete Soft Deleted admin
+
+## Collect PageView
+- Visiting the page should trigger collect API 
+
+## Logout Flow
+- After logging out the user invalidate the token
+
+## Bigquery, Glue, Kafka, Metabase, Mysql, Snowflake, Superset
+- Add and ingest data
+- Update table description and verify description after re-run
+- Edit and validate the owner
+- delete created service
+
+## Redshift
+- Add ingest data with DBT 
+- Verify DBT is ingested properly
+- Edit and validate the owner
+- delete created service
+
+## Postgres
+- Trigger select query to check the Queries tab
+- Add and ingest data
+- Add Usage ingestion
+- Update table description and verify description after re-run
+- Verify if usage is ingested properly
+- Edit and validate the owner
+- delete created service
+
+## Alerts 
+- Create a new alert for all data assets
+- Edit description for created Alert
+- Delete created alert
+- Create a new alert for all data assets and multiple filters
+- Delete created alert
+- Create a new alert for the Test case data asset
+- Delete test case alert
+- Create alert for Webhook/Slack/MSteams
+- Delete created alert for Webhook/Slack/MSteams
 
 
 
