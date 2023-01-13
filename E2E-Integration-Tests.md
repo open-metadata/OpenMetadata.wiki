@@ -132,15 +132,18 @@
 - Add announcement and verify the active announcement for the entity
 
 ## Glossary
-- Create a new glossary
-- Verify added glossary details
-- Create glossary term
-- Updating data of glossary
-- Updating data of glossary term
-- Check the Assets Tab (add glossary term to the entity)
-- Remove the Glossary term from the entity
-- Delete glossary term
-- Delete glossary
+
+- Create a new glossary flow should work properly 
+- Verify added glossary details 
+- Create glossary terms that should work properly 
+- Updating data of the glossary should work properly 
+- Update glossary term synonyms
+- Update glossary term reference and related terms 
+- Updating descriptions and tags of glossary terms should work properly 
+- Assets Tab should work properly 
+- Remove Glossary term from entity should work properly 
+- Delete glossary term should work properly 
+- Delete glossary should work properly
 
 ## Policies
 - Default Policies and Roles should be displayed
