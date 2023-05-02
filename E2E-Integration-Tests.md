@@ -169,6 +169,8 @@
 ## Service
 - Add the service
 - Update service description and owner
+- The service doc panel should render and fetch the selected service markdown doc file.
+- Should highlight the field section when the field is focused.
 
 
 ## Tags
