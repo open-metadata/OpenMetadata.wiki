@@ -255,3 +255,18 @@
 - Advance search should work properly for Add Rule Functionality
 
 
+## Add and remove the owner
+- For Table, Topic, Dashboard, Pipeline, and MLmodal
+- Database details page
+- Schema details page
+- Service details page
+- Teams details page
+- Test suite details page
+
+## Add Owner
+- Glossary page
+- GlossaryTerm page
+
+## Add and remove the Tier
+- For Table, Topic, Dashboard, Pipeline, and MLmodal
+- Database details page
