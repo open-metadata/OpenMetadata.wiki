@@ -268,3 +268,8 @@
 ## Add and remove the Tier
 - For Table, Topic, Dashboard, Pipeline, and MLmodal
 - Database details page
+
+## Data Insight Report 
+- Should have default alert with proper data
+- Should Update the alert
+- Should Update the alert to default values
