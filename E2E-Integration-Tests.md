@@ -262,8 +262,6 @@
 - Service details page
 - Teams details page
 - Test suite details page
-
-## Add Owner
 - Glossary page
 - GlossaryTerm page
 
