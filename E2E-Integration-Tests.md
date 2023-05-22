@@ -186,7 +186,8 @@
 - Add owner to created team
 - Add user to created team
 - Join team should work properly
-- Update the email of created team
+- Should show the email for created team
+- Update the email of a created team
 - Update the display name for the created team
 - Update description for created team
 - Leave team flow should work properly
