@@ -218,7 +218,7 @@
 ## Logout Flow
 - After logging out the user invalidate the token
 
-## Bigquery, Glue, Kafka, Metabase, Mysql, Snowflake, Superset
+## Bigquery, Glue, Kafka, Metabase, Mysql, Snowflake, Superset, MlFlow, S3, Airflow
 - Add and ingest data
 - Update table description and verify description after re-run
 - Edit and validate the owner
@@ -280,3 +280,20 @@
 - Should have a default config
 - Should update the config
 - Should Show the updated config
+
+## Update displayName
+- Table
+- Topic
+- Dashboard
+- pipeline
+- mlModel
+- container
+- dataModel
+- schema details page
+- database details page
+- database service
+- messaging service
+- dashboard service
+- pipeline service
+- ml model service
+- storage service
