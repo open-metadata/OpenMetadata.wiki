@@ -133,7 +133,7 @@
 
 ## Glossary
 
-- Create a new glossary flow should work properly 
+- Create a new glossary flow that should work properly 
 - Verify added glossary details 
 - Create glossary terms that should work properly 
 - Updating data of the glossary should work properly 
@@ -186,6 +186,7 @@
 - Add owner to created team
 - Add user to created team
 - Join team should work properly
+- Update the email of created team
 - Update the display name for the created team
 - Update description for created team
 - Leave team flow should work properly
@@ -273,3 +274,8 @@
 - Should have default alert with proper data
 - Should Update the alert
 - Should Update the alert to default values
+
+## Custom Logo
+- Should have a default config
+- Should update the config
+- Should Show the updated config
